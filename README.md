@@ -10,7 +10,7 @@ All data is saved to CSV files so it is kept between runs.
 
 ## Installation
 ```
-git clone https://github.com/<your-username>/library-management-system.git
+git clone https://github.com/<Sumaya-Macamo>/library-management-system.git
 cd library-management-system
 ```
 
