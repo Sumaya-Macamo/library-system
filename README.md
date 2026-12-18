@@ -19,6 +19,11 @@ cd library-management-system
 python main.py
 ```
 
+If `python` is not recognised on Windows, use:
+```
+py main.py
+```
+
 ## Example usage
 ```
 ===== Library Management System =====
