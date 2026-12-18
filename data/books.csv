@@ -1,5 +1,5 @@
 book_id,title,author,year,available
-B001,Things Fall Apart,Chinua Achebe,1958,False
+B001,Things Fall Apart,Chinua Achebe,1958,True
 B002,Half of a Yellow Sun,Chimamanda Ngozi Adichie,2006,True
 B003,Python Crash Course,Eric Matthes,2019,False
 B004,Clean Code,Robert C. Martin,2008,True
